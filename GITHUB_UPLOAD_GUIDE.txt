@@ -1,0 +1,26 @@
+GITHUB UPLOAD GUIDE - REPOSITORY OWNER
+
+Repository:
+https://github.com/4L4CRlTY/GIS-PRACTICE
+
+GitHub blocks ordinary files above 100 MiB. This folder already contains .gitattributes rules for the two large shapefiles.
+
+Commands from the GIS PRACTICE folder:
+
+git lfs install
+git init
+git branch -M main
+git remote add origin https://github.com/4L4CRlTY/GIS-PRACTICE.git
+git add .
+git commit -m "Add complete GIS 402 exercises, data, projects, and Bisaya tutorials"
+git push -u origin main
+
+After pushing:
+1. Open the repository on GitHub.
+2. Go to Settings.
+3. Find Archives.
+4. Enable Include Git LFS objects in archives.
+5. Test Code > Download ZIP using another folder.
+6. Extract it and run START_GIS_PRACTICE.bat.
+
+Before making the repository public, confirm that the instructor permits redistribution of the laboratory manual and instructor-supplied datasets.

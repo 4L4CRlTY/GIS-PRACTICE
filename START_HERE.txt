@@ -1,0 +1,12 @@
+GIS PRACTICE - START HERE
+
+1. Siguroha nga na-EXTRACT ALL na ang downloaded ZIP.
+2. Ablihi ang GIS_402 folder.
+3. Adto sa GUIDE TUTORIAL.
+4. Ablihi ang README - GIYA SA PAGGAMIT.txt.
+5. Sa matag exercise, ablihi una ang TEXT GUIDE ug sunod ang PICTURE TUTORIAL.
+6. Ang gamiton nga software sa manual-aligned workflow kay QGIS Desktop 2.14.3 Essen.
+
+Exercise 02 download/setup guide:
+GIS_402\GUIDE TUTORIAL\Exercise 02\TEXT GUIDE\Exercise_02_Bisaya_Text_Guide.docx
+

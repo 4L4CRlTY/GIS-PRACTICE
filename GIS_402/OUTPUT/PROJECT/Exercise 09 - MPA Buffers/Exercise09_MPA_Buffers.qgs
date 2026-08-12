@@ -1,0 +1,309 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<qgis projectname="Exercise 09 QGIS 2.14.3 Project" version="2.14.3-Essen">
+  <title>Exercise 09 QGIS 2.14.3 Project</title>
+  <layer-tree-group expanded="1" checked="Qt::Checked" name="">
+    <customproperties />
+    <layer-tree-layer expanded="1" checked="Qt::Checked" id="Exercise_09___Training_MPA20260812082115396" name="Exercise 09 - Training MPA">
+      <customproperties />
+    </layer-tree-layer>
+    <layer-tree-layer expanded="1" checked="Qt::Checked" id="Exercise_09___Province20260812082115382" name="Exercise 09 - Province">
+      <customproperties />
+    </layer-tree-layer>
+    <layer-tree-layer expanded="1" checked="Qt::Checked" id="Exercise_09___3_km_Buffer20260812082115382" name="Exercise 09 - 3 km Buffer">
+      <customproperties />
+    </layer-tree-layer>
+  </layer-tree-group>
+  <relations />
+  <projectlayers>
+    <maplayer minimumScale="0" maximumScale="1e+08" simplifyDrawingHints="1" minLabelScale="0" maxLabelScale="1e+08" simplifyDrawingTol="1" geometry="Polygon" simplifyMaxScale="1" type="vector" hasScaleBasedVisibilityFlag="0" simplifyLocal="1" scaleBasedLabelVisibilityFlag="0">
+      <id>Exercise_09___3_km_Buffer20260812082115382</id>
+      <datasource>../../VECTORS/Exercise 09 - MPA Buffers/SoLeyte_buf3k.shp</datasource>
+      <keywordList>
+        <value />
+      </keywordList>
+      <layername>Exercise 09 - 3 km Buffer</layername>
+      <srs>
+        <spatialrefsys>
+          <proj4>+proj=utm +zone=51 +datum=WGS84 +units=m +no_defs</proj4>
+          <srsid>3135</srsid>
+          <srid>32651</srid>
+          <authid>EPSG:32651</authid>
+          <description>WGS 84 / UTM zone 51N</description>
+          <projectionacronym>utm</projectionacronym>
+          <ellipsoidacronym>WGS84</ellipsoidacronym>
+          <geographicflag>false</geographicflag>
+        </spatialrefsys>
+      </srs>
+      <provider encoding="System">ogr</provider>
+      <previewExpression />
+      <vectorjoins />
+      <layerDependencies />
+      <expressionfields />
+      <map-layer-style-manager current="">
+        <map-layer-style name="" />
+      </map-layer-style-manager>
+      <renderer-v2 forceraster="0" symbollevels="0" type="singleSymbol" enableorderby="0">
+        <symbols>
+          <symbol alpha="1" clip_to_extent="1" type="fill" name="0">
+            <layer pass="0" class="SimpleFill" locked="0">
+              <prop k="border_width_map_unit_scale" v="0,0,0,0,0,0" />
+              <prop k="color" v="129,212,250,255" />
+              <prop k="joinstyle" v="bevel" />
+              <prop k="offset" v="0,0" />
+              <prop k="offset_map_unit_scale" v="0,0,0,0,0,0" />
+              <prop k="offset_unit" v="MM" />
+              <prop k="outline_color" v="0,0,0,255" />
+              <prop k="outline_style" v="solid" />
+              <prop k="outline_width" v="0.26" />
+              <prop k="outline_width_unit" v="MM" />
+              <prop k="style" v="solid" />
+            </layer>
+          </symbol>
+        </symbols>
+        <rotation />
+        <sizescale scalemethod="diameter" />
+      </renderer-v2>
+      <labeling type="simple" />
+      <customproperties />
+      <blendMode>0</blendMode>
+      <featureBlendMode>0</featureBlendMode>
+      <layerTransparency>0</layerTransparency>
+      <displayfield>DIST_M</displayfield>
+      <label>0</label>
+      <labelattributes>
+        <label fieldname="" text="Label" />
+        <family fieldname="" name="MS Shell Dlg 2" />
+        <size fieldname="" units="pt" value="12" />
+        <bold fieldname="" on="0" />
+        <italic fieldname="" on="0" />
+        <underline fieldname="" on="0" />
+        <strikeout fieldname="" on="0" />
+        <color fieldname="" red="0" blue="0" green="0" />
+        <x fieldname="" />
+        <y fieldname="" />
+        <offset x="0" y="0" units="pt" yfieldname="" xfieldname="" />
+        <angle fieldname="" value="0" auto="0" />
+        <alignment fieldname="" value="center" />
+        <buffercolor fieldname="" red="255" blue="255" green="255" />
+        <buffersize fieldname="" units="pt" value="1" />
+        <bufferenabled fieldname="" on="" />
+        <multilineenabled fieldname="" on="" />
+        <selectedonly on="" />
+      </labelattributes>
+      <annotationform />
+      <excludeAttributesWMS />
+      <excludeAttributesWFS />
+      <attributeactions />
+      <editform />
+      <editforminit />
+      <editforminitcodesource>0</editforminitcodesource>
+      <editforminitfilepath />
+      <editforminitcode />
+      <featformsuppress>0</featformsuppress>
+      <editorlayout>generatedlayout</editorlayout>
+      <widgets />
+      <conditionalstyles>
+        <rowstyles />
+        <fieldstyles />
+      </conditionalstyles>
+    </maplayer>
+    <maplayer minimumScale="0" maximumScale="1e+08" simplifyDrawingHints="1" minLabelScale="0" maxLabelScale="1e+08" simplifyDrawingTol="1" geometry="Polygon" simplifyMaxScale="1" type="vector" hasScaleBasedVisibilityFlag="0" simplifyLocal="1" scaleBasedLabelVisibilityFlag="0">
+      <id>Exercise_09___Province20260812082115382</id>
+      <datasource>../../VECTORS/Exercise 09 - MPA Buffers/SouthernLeyte_Prov_dp.shp</datasource>
+      <keywordList>
+        <value />
+      </keywordList>
+      <layername>Exercise 09 - Province</layername>
+      <srs>
+        <spatialrefsys>
+          <proj4>+proj=utm +zone=51 +datum=WGS84 +units=m +no_defs</proj4>
+          <srsid>3135</srsid>
+          <srid>32651</srid>
+          <authid>EPSG:32651</authid>
+          <description>WGS 84 / UTM zone 51N</description>
+          <projectionacronym>utm</projectionacronym>
+          <ellipsoidacronym>WGS84</ellipsoidacronym>
+          <geographicflag>false</geographicflag>
+        </spatialrefsys>
+      </srs>
+      <provider encoding="System">ogr</provider>
+      <previewExpression />
+      <vectorjoins />
+      <layerDependencies />
+      <expressionfields />
+      <map-layer-style-manager current="">
+        <map-layer-style name="" />
+      </map-layer-style-manager>
+      <renderer-v2 forceraster="0" symbollevels="0" type="singleSymbol" enableorderby="0">
+        <symbols>
+          <symbol alpha="1" clip_to_extent="1" type="fill" name="0">
+            <layer pass="0" class="SimpleFill" locked="0">
+              <prop k="border_width_map_unit_scale" v="0,0,0,0,0,0" />
+              <prop k="color" v="165,214,167,255" />
+              <prop k="joinstyle" v="bevel" />
+              <prop k="offset" v="0,0" />
+              <prop k="offset_map_unit_scale" v="0,0,0,0,0,0" />
+              <prop k="offset_unit" v="MM" />
+              <prop k="outline_color" v="0,0,0,255" />
+              <prop k="outline_style" v="solid" />
+              <prop k="outline_width" v="0.26" />
+              <prop k="outline_width_unit" v="MM" />
+              <prop k="style" v="solid" />
+            </layer>
+          </symbol>
+        </symbols>
+        <rotation />
+        <sizescale scalemethod="diameter" />
+      </renderer-v2>
+      <labeling type="simple" />
+      <customproperties />
+      <blendMode>0</blendMode>
+      <featureBlendMode>0</featureBlendMode>
+      <layerTransparency>0</layerTransparency>
+      <displayfield>NAME</displayfield>
+      <label>0</label>
+      <labelattributes>
+        <label fieldname="" text="Label" />
+        <family fieldname="" name="MS Shell Dlg 2" />
+        <size fieldname="" units="pt" value="12" />
+        <bold fieldname="" on="0" />
+        <italic fieldname="" on="0" />
+        <underline fieldname="" on="0" />
+        <strikeout fieldname="" on="0" />
+        <color fieldname="" red="0" blue="0" green="0" />
+        <x fieldname="" />
+        <y fieldname="" />
+        <offset x="0" y="0" units="pt" yfieldname="" xfieldname="" />
+        <angle fieldname="" value="0" auto="0" />
+        <alignment fieldname="" value="center" />
+        <buffercolor fieldname="" red="255" blue="255" green="255" />
+        <buffersize fieldname="" units="pt" value="1" />
+        <bufferenabled fieldname="" on="" />
+        <multilineenabled fieldname="" on="" />
+        <selectedonly on="" />
+      </labelattributes>
+      <annotationform />
+      <excludeAttributesWMS />
+      <excludeAttributesWFS />
+      <attributeactions />
+      <editform />
+      <editforminit />
+      <editforminitcodesource>0</editforminitcodesource>
+      <editforminitfilepath />
+      <editforminitcode />
+      <featformsuppress>0</featformsuppress>
+      <editorlayout>generatedlayout</editorlayout>
+      <widgets />
+      <conditionalstyles>
+        <rowstyles />
+        <fieldstyles />
+      </conditionalstyles>
+    </maplayer>
+    <maplayer minimumScale="0" maximumScale="1e+08" simplifyDrawingHints="1" minLabelScale="0" maxLabelScale="1e+08" simplifyDrawingTol="1" geometry="Polygon" simplifyMaxScale="1" type="vector" hasScaleBasedVisibilityFlag="0" simplifyLocal="1" scaleBasedLabelVisibilityFlag="0">
+      <id>Exercise_09___Training_MPA20260812082115396</id>
+      <datasource>../../VECTORS/Exercise 09 - MPA Buffers/SoLeyte_MPA_Training.shp</datasource>
+      <keywordList>
+        <value />
+      </keywordList>
+      <layername>Exercise 09 - Training MPA</layername>
+      <srs>
+        <spatialrefsys>
+          <proj4>+proj=utm +zone=51 +datum=WGS84 +units=m +no_defs</proj4>
+          <srsid>3135</srsid>
+          <srid>32651</srid>
+          <authid>EPSG:32651</authid>
+          <description>WGS 84 / UTM zone 51N</description>
+          <projectionacronym>utm</projectionacronym>
+          <ellipsoidacronym>WGS84</ellipsoidacronym>
+          <geographicflag>false</geographicflag>
+        </spatialrefsys>
+      </srs>
+      <provider encoding="System">ogr</provider>
+      <previewExpression />
+      <vectorjoins />
+      <layerDependencies />
+      <expressionfields />
+      <map-layer-style-manager current="">
+        <map-layer-style name="" />
+      </map-layer-style-manager>
+      <renderer-v2 forceraster="0" symbollevels="0" type="singleSymbol" enableorderby="0">
+        <symbols>
+          <symbol alpha="1" clip_to_extent="1" type="fill" name="0">
+            <layer pass="0" class="SimpleFill" locked="0">
+              <prop k="border_width_map_unit_scale" v="0,0,0,0,0,0" />
+              <prop k="color" v="0,105,92,255" />
+              <prop k="joinstyle" v="bevel" />
+              <prop k="offset" v="0,0" />
+              <prop k="offset_map_unit_scale" v="0,0,0,0,0,0" />
+              <prop k="offset_unit" v="MM" />
+              <prop k="outline_color" v="0,0,0,255" />
+              <prop k="outline_style" v="solid" />
+              <prop k="outline_width" v="0.26" />
+              <prop k="outline_width_unit" v="MM" />
+              <prop k="style" v="solid" />
+            </layer>
+          </symbol>
+        </symbols>
+        <rotation />
+        <sizescale scalemethod="diameter" />
+      </renderer-v2>
+      <labeling type="simple" />
+      <customproperties />
+      <blendMode>0</blendMode>
+      <featureBlendMode>0</featureBlendMode>
+      <layerTransparency>0</layerTransparency>
+      <displayfield>MUNI</displayfield>
+      <label>0</label>
+      <labelattributes>
+        <label fieldname="" text="Label" />
+        <family fieldname="" name="MS Shell Dlg 2" />
+        <size fieldname="" units="pt" value="12" />
+        <bold fieldname="" on="0" />
+        <italic fieldname="" on="0" />
+        <underline fieldname="" on="0" />
+        <strikeout fieldname="" on="0" />
+        <color fieldname="" red="0" blue="0" green="0" />
+        <x fieldname="" />
+        <y fieldname="" />
+        <offset x="0" y="0" units="pt" yfieldname="" xfieldname="" />
+        <angle fieldname="" value="0" auto="0" />
+        <alignment fieldname="" value="center" />
+        <buffercolor fieldname="" red="255" blue="255" green="255" />
+        <buffersize fieldname="" units="pt" value="1" />
+        <bufferenabled fieldname="" on="" />
+        <multilineenabled fieldname="" on="" />
+        <selectedonly on="" />
+      </labelattributes>
+      <annotationform />
+      <excludeAttributesWMS />
+      <excludeAttributesWFS />
+      <attributeactions />
+      <editform />
+      <editforminit />
+      <editforminitcodesource>0</editforminitcodesource>
+      <editforminitfilepath />
+      <editforminitcode />
+      <featformsuppress>0</featformsuppress>
+      <editorlayout>generatedlayout</editorlayout>
+      <widgets />
+      <conditionalstyles>
+        <rowstyles />
+        <fieldstyles />
+      </conditionalstyles>
+    </maplayer>
+  </projectlayers>
+  <properties>
+    <Measurement>
+      <DistanceUnits type="QString" />
+      <AreaUnits type="QString" />
+    </Measurement>
+    <Paths>
+      <Absolute type="bool">false</Absolute>
+    </Paths>
+    <PositionPrecision>
+      <DecimalPlaces type="int">2</DecimalPlaces>
+      <Automatic type="bool">true</Automatic>
+    </PositionPrecision>
+  </properties>
+  <visibility-presets />
+</qgis>

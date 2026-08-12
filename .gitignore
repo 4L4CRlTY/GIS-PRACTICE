@@ -1,0 +1,18 @@
+# Internal builders, QA renders, and temporary captures
+tmp/
+
+# Windows / Office temporary files
+Thumbs.db
+Desktop.ini
+~$*
+*.tmp
+
+# QGIS temporary and backup files
+*.qgs~
+*.qgz~
+*.aux.xml
+
+# Python caches
+__pycache__/
+*.pyc
+

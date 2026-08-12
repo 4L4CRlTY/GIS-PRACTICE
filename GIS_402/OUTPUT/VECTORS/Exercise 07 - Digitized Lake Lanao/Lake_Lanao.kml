@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Folder><name>Lake_Lanao</name>
+  <Placemark>
+	<name>Lake Lanao - Training</name>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+      <Polygon><outerBoundaryIs><LinearRing><coordinates>124.135,8.17,0 124.27,8.125,0 124.33,8.02,0 124.315,7.9,0 124.245,7.81,0 124.125,7.79,0 124.03,7.845,0 123.965,7.945,0 123.985,8.07,0 124.055,8.145,0 124.135,8.17,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+</Folder>
+</Document></kml>
