@@ -1,45 +1,204 @@
-# GIS PRACTICE - GIS 402
+<div align="center">
 
-Beginner-friendly GIS 402 practice package para sa Exercises 01-16.
+# 🗺️ GIS PRACTICE
 
-## Pinakasayon nga pag-download
+### GIS 402 Beginner Learning Package
 
-1. Ablihi ang repository: https://github.com/4L4CRlTY/GIS-PRACTICE
-2. I-click ang **Code**.
-3. I-click ang **Download ZIP**.
-4. Human ma-download, i-right-click ang ZIP ug pilia ang **Extract All**.
-5. Ablihi ang extracted `GIS-PRACTICE` folder.
-6. Double-click ang `START_GIS_PRACTICE.bat` aron ma-check ang folder structure ug ma-open ang main guide.
+**Exercises 01–16 · Bisaya Guides · QGIS Projects · Practice Data · Expected Outputs**
 
-> Dili na kinahanglan mano-manohon og create ang DATA, OUTPUT, PROJECT, ug GUIDE TUTORIAL folders. Apil na sila sa download.
+![QGIS](https://img.shields.io/badge/QGIS-2.14.3%20Essen-589632?logo=qgis&logoColor=white)
+![Exercises](https://img.shields.io/badge/Exercises-01--16-1F4E79)
+![Language](https://img.shields.io/badge/Guide-Bisaya-FF7000)
+![Level](https://img.shields.io/badge/Level-Beginner-2EA44F)
 
-## QGIS version
+[⬇️ Download Complete ZIP](https://github.com/4L4CRlTY/GIS-PRACTICE/archive/refs/heads/main.zip)
+·
+[📖 Open Main Guide](<GIS_402/GUIDE TUTORIAL/README - GIYA SA PAGGAMIT.txt>)
+·
+[📁 Browse Exercises](<GIS_402/GUIDE TUTORIAL>)
 
-Gamiton sa tutorials: **QGIS Desktop 2.14.3 Essen (64-bit)**.
+</div>
 
-Official archived installer:
-https://download.osgeo.org/qgis/win64/QGIS-OSGeo4W-2.14.3-2-Setup-x86_64.exe
+---
 
-Old/unsupported na kini nga QGIS version ug gigamit lamang kay mao ang pinakaduol sa laboratory manual. Kung naa nay QGIS 2.14.3 sa computer, dili na kinahanglan mag-install usab.
+## 👋 Welcome!
 
-## Asa magsugod
+Kini nga repository usa ka **beginner-friendly GIS 402 practice package**. Naa na dinhi ang organized folders, datasets, QGIS projects, outputs, Bisaya text guides, ug picture tutorials para sa Exercises 01–16.
 
-- Exercise folders: `GIS_402/GUIDE TUTORIAL/Exercise 01` hangtod `Exercise 16`
-- Text instructions: `TEXT GUIDE`
-- Screenshot instructions: `PICTURE TUTORIAL`
-- QGIS projects: `GIS_402/OUTPUT/PROJECT`
-- Input data: `GIS_402/DATA`
-- Finished/training outputs: `GIS_402/OUTPUT`
+> **Dili na kinahanglan mano-manohon og create ang folders.** I-download ug i-extract lamang ang complete package.
 
-Sugdi sa `GIS_402/GUIDE TUTORIAL/README - GIYA SA PAGGAMIT.txt`.
+---
 
-## Importanteng data notice
+## 🚀 Quick Start
 
-- Ang folders nga adunay `TRAINING`, `DEMO`, o `SUBSTITUTE` dili official survey/legal datasets.
-- Ang Exercise 15 substitutes gigamit tungod kay incomplete ang available OSM shapefile components.
-- Ang Exercise 16 population/voter/area values gikan sa instructor table; ang current mayor/party fields wala gi-invento.
-- Pang-edukasyon lamang kini. Siguroha nga gitugotan sa instructor ang pag-share sa course manual ug instructor-supplied datasets.
+### 1. Download
 
-## Para sa repository owner
+I-click ang **[Download Complete ZIP](https://github.com/4L4CRlTY/GIS-PRACTICE/archive/refs/heads/main.zip)** o gamita ang **Code → Download ZIP**.
 
-Ang dagkong `.shp` files gigamit ang Git Large File Storage (Git LFS). Human sa push, adto sa repository **Settings > Archives** ug i-enable ang **Include Git LFS objects in archives** aron maapil ang complete shapefiles sa Download ZIP.
+### 2. Extract
+
+Adto sa `Downloads`, i-right-click ang ZIP, dayon pilia ang **Extract All**.
+
+> Ayaw pagtrabaho diretso sulod sa compressed ZIP kay mahimong missing o locked ang datasets.
+
+### 3. Check the folders
+
+Sulod sa extracted folder, double-click:
+
+```text
+START_GIS_PRACTICE.bat
+```
+
+Mo-check kini kung kompleto ang important folders ug mo-open sa main beginner guide.
+
+### 4. Open the correct QGIS
+
+Gamita ang:
+
+```text
+QGIS Desktop 2.14.3 Essen (64-bit)
+```
+
+Kung installed na kini sa imong computer, **dili na kinahanglan mag-install usab**.
+
+---
+
+## 📦 Unsa ang Apil?
+
+```text
+GIS-PRACTICE/
+│
+├── GIS_402/
+│   ├── CLASS MATERIALS/
+│   ├── DATA/
+│   │   ├── GPS/
+│   │   ├── GRAPHICS/
+│   │   ├── TABLES/
+│   │   └── VECTORS/
+│   ├── GUIDE TUTORIAL/
+│   │   ├── Exercise 01/
+│   │   ├── Exercise 02/
+│   │   ├── ...
+│   │   └── Exercise 16/
+│   ├── OUTPUT/
+│   │   ├── GRAPHICS/
+│   │   ├── PROJECT/
+│   │   ├── RASTERS/
+│   │   ├── TABLES/
+│   │   └── VECTORS/
+│   └── SOFTWARE DOWNLOADS/
+│
+├── GIS_Lab_Manual.pdf
+├── README.md
+├── START_HERE.txt
+└── START_GIS_PRACTICE.bat
+```
+
+### Sa matag exercise folder
+
+- **TEXT GUIDE** — detalyadong Bisaya step-by-step, input paths, output names, ug source links.
+- **PICTURE TUTORIAL** — actual QGIS screenshots o visual instructions nga adunay orange arrows ug callouts.
+- **DATA** — exercise-labeled input files.
+- **OUTPUT** — exercise-labeled vector, raster, table, graphic, ug project results.
+
+---
+
+## 📚 Exercise Overview
+
+| Exercise | Topic | Main result |
+|:--:|---|---|
+| 01 | Getting Started | Course/laboratory orientation |
+| 02 | File Management & Software Installation | Download ZIP, automatic folders, ug QGIS setup |
+| 03 | Introduction to QGIS | Regions layer ug saved QGIS project |
+| 04 | Colors and Labels | Colored ug labeled Southern Leyte municipalities |
+| 05 | Creating a New Dataset | Exported `Sogod_Bndry` shapefile |
+| 06 | Editing Features | Edited ug dissolved Southern Leyte province |
+| 07 | Digitizing | Lake Lanao polygon datasets |
+| 08 | Georeferencing | Georeferenced instructor hazard map |
+| 09 | MPA and Buffer Analysis | Projected province, 3 km buffer, ug training MPA |
+| 10 | Export, Dissolve, and Merge | Merged ARMM training provinces |
+| 11 | Field Calculator | Area, population, ug voter-density fields |
+| 12 | Simple Map Layout | Simple map image ug layout template |
+| 13 | Advanced Map Layout | Southern Leyte map with locator context |
+| 14 | GPS Integration | Instructor points ug 20 training waypoints |
+| 15 | Secondary Data | Training OSM/KML-style overlays |
+| 16 | Attribute Join | Population table joined to 19 municipalities |
+
+---
+
+## 🧭 Asa Pangitaon ang Files?
+
+| Kinahanglan | Folder |
+|---|---|
+| Beginner instructions | `GIS_402/GUIDE TUTORIAL/Exercise XX` |
+| Input datasets | `GIS_402/DATA` |
+| QGIS projects | `GIS_402/OUTPUT/PROJECT` |
+| Vector outputs | `GIS_402/OUTPUT/VECTORS` |
+| Raster outputs | `GIS_402/OUTPUT/RASTERS` |
+| Tables/CSV | `GIS_402/OUTPUT/TABLES` |
+| Map images/layouts | `GIS_402/OUTPUT/GRAPHICS` |
+
+💡 **Tip:** Pangitaa kanunay ang `Exercise XX` sa folder name aron dali makita ang corresponding data ug output.
+
+---
+
+## 🖥️ QGIS Installer
+
+Ang laboratory manual mas duol sa interface sa **QGIS Desktop 2.14.3 Essen**.
+
+**Official OSGeo archived installer (Windows 64-bit):**
+
+[Download QGIS 2.14.3 Essen](https://download.osgeo.org/qgis/win64/QGIS-OSGeo4W-2.14.3-2-Setup-x86_64.exe)
+
+> ⚠️ Old ug unsupported na kini nga version. Gigamit lamang kini para mosunod sa old laboratory manual. Ayaw gamita para sa security-sensitive o production work.
+
+---
+
+## ⚠️ Importanteng Data Notes
+
+- Ang files nga adunay **TRAINING**, **DEMO**, o **SUBSTITUTE** dili official survey o legal boundary data.
+- **Exercise 08:** instructor hazard map ug matching control points ang primary source.
+- **Exercise 14:** adunay 3 instructor GPS points ug separate nga 20-point training set.
+- **Exercise 15:** training substitutes ang gigamit kay incomplete ang available OSM shapefile components.
+- **Exercise 16:** instructor table ang source sa population, voter, ug area values. Ang mayor/party fields wala gi-invento.
+- Pang-edukasyon lamang ang repository. Siguroha nga gitugotan sa instructor ang public redistribution sa course manual ug instructor-supplied datasets.
+
+---
+
+## 🛠️ Troubleshooting
+
+### Blank ang map canvas
+
+Pilia ang layer, dayon adto sa **View → Zoom Full** o **Zoom to Layer**.
+
+### Missing ang layer
+
+Siguroha nga na-**Extract All** ang ZIP. Ayaw ibalhin ang QGIS project nga bulag sa `GIS_402` folder structure.
+
+### Wala ang complete large shapefile human sa Download ZIP
+
+Ang repository owner kinahanglan mo-enable sa **Settings → Archives → Include Git LFS objects in archives**. Alternatibo, gamita ang Git clone nga adunay Git LFS.
+
+### Lahi ang QGIS interface
+
+I-check ang title bar. Para sa manual-aligned tutorials, kinahanglan makita ang **QGIS 2.14.3 Essen**.
+
+---
+
+## ✅ Recommended Workflow
+
+1. Ablihi ang `TEXT GUIDE`.
+2. Ablihi ang corresponding `PICTURE TUTORIAL`.
+3. Ablihi ang exercise-labeled QGIS project.
+4. Sundon ang steps ug gamita lamang ang data folder sa maong exercise.
+5. I-save ang result sa corresponding exercise-labeled output folder.
+
+---
+
+<div align="center">
+
+### Happy mapping! 🌏
+
+Made for GIS 402 beginners and classmates learning QGIS together.
+
+</div>
