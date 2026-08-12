@@ -1,0 +1,64 @@
+<?xml version="1.0"?>
+<gpx version="1.1" creator="GDAL 2.2.4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.topografix.com/GPX/1/1" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+<metadata><bounds minlat="10.381000000000000" minlon="124.971999999999994" maxlat="10.393000000000001" maxlon="124.988799999999998"/></metadata>                
+<wpt lat="10.381" lon="124.972">
+  <name>WP01</name>
+</wpt>
+<wpt lat="10.381" lon="124.9762">
+  <name>WP02</name>
+</wpt>
+<wpt lat="10.381" lon="124.9804">
+  <name>WP03</name>
+</wpt>
+<wpt lat="10.381" lon="124.9846">
+  <name>WP04</name>
+</wpt>
+<wpt lat="10.381" lon="124.9888">
+  <name>WP05</name>
+</wpt>
+<wpt lat="10.385" lon="124.972">
+  <name>WP06</name>
+</wpt>
+<wpt lat="10.385" lon="124.9762">
+  <name>WP07</name>
+</wpt>
+<wpt lat="10.385" lon="124.9804">
+  <name>WP08</name>
+</wpt>
+<wpt lat="10.385" lon="124.9846">
+  <name>WP09</name>
+</wpt>
+<wpt lat="10.385" lon="124.9888">
+  <name>WP10</name>
+</wpt>
+<wpt lat="10.389" lon="124.972">
+  <name>WP11</name>
+</wpt>
+<wpt lat="10.389" lon="124.9762">
+  <name>WP12</name>
+</wpt>
+<wpt lat="10.389" lon="124.9804">
+  <name>WP13</name>
+</wpt>
+<wpt lat="10.389" lon="124.9846">
+  <name>WP14</name>
+</wpt>
+<wpt lat="10.389" lon="124.9888">
+  <name>WP15</name>
+</wpt>
+<wpt lat="10.393" lon="124.972">
+  <name>WP16</name>
+</wpt>
+<wpt lat="10.393" lon="124.9762">
+  <name>WP17</name>
+</wpt>
+<wpt lat="10.393" lon="124.9804">
+  <name>WP18</name>
+</wpt>
+<wpt lat="10.393" lon="124.9846">
+  <name>WP19</name>
+</wpt>
+<wpt lat="10.393" lon="124.9888">
+  <name>WP20</name>
+</wpt>
+</gpx>
