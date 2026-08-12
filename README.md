@@ -160,6 +160,8 @@ Ang laboratory manual mas duol sa interface sa **QGIS Desktop 2.14.3 Essen**.
 
 [Download QGIS 2.14.3 Essen](https://download.osgeo.org/qgis/win64/QGIS-OSGeo4W-2.14.3-2-Setup-x86_64.exe)
 
+[📘 Open Complete Bisaya QGIS 2.14.3 Installation Picture Guide](<GIS_402/GUIDE TUTORIAL/Exercise 02/QGIS INSTALLATION GUIDE/QGIS_2.14.3_Bisaya_Installation_Picture_Guide.docx>)
+
 > ⚠️ Old ug unsupported na kini nga version. Gigamit lamang kini para mosunod sa old laboratory manual. Ayaw gamita para sa security-sensitive o production work.
 
 ---
