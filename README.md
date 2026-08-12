@@ -187,9 +187,9 @@ Pilia ang layer, dayon adto sa **View → Zoom Full** o **Zoom to Layer**.
 
 Siguroha nga na-**Extract All** ang ZIP. Ayaw ibalhin ang QGIS project nga bulag sa `GIS_402` folder structure.
 
-### Wala ang complete large shapefile human sa Download ZIP
+### `Invalid Data Source` o 134 bytes ra ang `Regions.shp`
 
-Ang repository owner kinahanglan mo-enable sa **Settings → Archives → Include Git LFS objects in archives**. Alternatibo, gamita ang Git clone nga adunay Git LFS.
+Ang current repository adunay ZIP-safe, valid region shapefile nga kapin 1 MB ug dili na Git LFS pointer. I-delete ang daang extracted Main folder, i-download pag-usab ang current ZIP, ug siguroha nga kopyahon ang **tanang files** sa exercise dataset folder—dili `.shp` lamang.
 
 ### Lahi ang QGIS interface
 
