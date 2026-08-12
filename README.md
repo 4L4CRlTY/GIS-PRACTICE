@@ -18,6 +18,8 @@
 [📖 Open Main Guide](<GIS_402/GUIDE TUTORIAL/README - GIYA SA PAGGAMIT.txt>)
 ·
 [📁 Browse Exercises](<GIS_402/GUIDE TUTORIAL>)
+·
+[🧭 Dataset Source & Setup](<GIS_402/GUIDE TUTORIAL/DATASET SOURCE AND SETUP GUIDE - BISAYA.md>)
 
 </div>
 
@@ -28,6 +30,8 @@
 Kini nga repository usa ka **beginner-friendly GIS 402 practice package**. Naa na dinhi ang organized folders, datasets, QGIS projects, outputs, Bisaya text guides, ug picture tutorials para sa Exercises 01–16.
 
 > **Dili na kinahanglan mano-manohon og create ang folders.** I-download ug i-extract lamang ang complete package.
+
+Kini nga main repository mao ang **guide ug reference/answer copy**. Ang separate **Practice - No Output** repository mao ang gamiton sa estudyante sa paghimo sa Exercises 03–16 gikan sa sinugdanan. Pinaagi sa pag-download ug pag-extract sa practice repository, kompleto na dayon ang Exercise 02 folder structure.
 
 ---
 

@@ -1,15 +1,6 @@
 # GitHub blocks regular Git files above 100 MiB. These detailed shapefiles use Git LFS.
 GIS_402/DATA/VECTORS/**/Regions.shp filter=lfs diff=lfs merge=lfs -text
 GIS_402/DATA/VECTORS/**/PHL_Country_Regions.shp filter=lfs diff=lfs merge=lfs -text
-"PRACTICE - NO OUTPUT/GIS_402/DATA/VECTORS/**/Regions.shp" filter=lfs diff=lfs merge=lfs -text
-"PRACTICE - NO OUTPUT/GIS_402/DATA/VECTORS/**/PHL_Country_Regions.shp" filter=lfs diff=lfs merge=lfs -text
-"PRACTICE - NO OUTPUT/**/*.docx" filter=lfs diff=lfs merge=lfs -text
-"PRACTICE - NO OUTPUT/**/*.shp" filter=lfs diff=lfs merge=lfs -text
-"PRACTICE - NO OUTPUT/**/*.shx" filter=lfs diff=lfs merge=lfs -text
-"PRACTICE - NO OUTPUT/**/*.dbf" filter=lfs diff=lfs merge=lfs -text
-"PRACTICE - NO OUTPUT/**/*.jpg" filter=lfs diff=lfs merge=lfs -text
-"PRACTICE - NO OUTPUT/**/*.xlsx" filter=lfs diff=lfs merge=lfs -text
-
 # Preserve consistent text files across Windows clones.
 *.md text eol=lf
 *.txt text eol=crlf
