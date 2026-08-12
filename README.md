@@ -107,7 +107,7 @@ GIS-PRACTICE/
 ### Sa matag exercise folder
 
 - **TEXT GUIDE** — detalyadong Bisaya step-by-step, input paths, output names, ug source links.
-- **PICTURE TUTORIAL** — actual QGIS screenshots o visual instructions nga adunay orange arrows ug callouts.
+- **PICTURE TUTORIAL** — usa ka action kada page: actual GitHub, Windows File Explorer, ug QGIS 2.14.3 screenshots nga adunay orange arrow sa exact click target.
 - **DATA** — exercise-labeled input files.
 - **OUTPUT** — exercise-labeled vector, raster, table, graphic, ug project results.
 

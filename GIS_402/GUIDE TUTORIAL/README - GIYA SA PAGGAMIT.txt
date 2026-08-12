@@ -4,7 +4,7 @@ QGIS nga ablihan: QGIS Desktop 2.14.3 (Essen)
 
 SA MATAG EXERCISE FOLDER:
 1. Ablihi una ang TEXT GUIDE. Dinhi makita ang Bisaya nga step-by-step, data paths, output names, ug download links.
-2. Ablihi sunod ang PICTURE TUTORIAL. Exercise 03-16 adunay bag-ong actual QGIS 2.14.3 screenshots, orange arrows/callouts, ug expected output.
+2. Ablihi sunod ang PICTURE TUTORIAL. Exercise 03-16 adunay actual GitHub, Windows File Explorer, ug QGIS 2.14.3 screenshots. Usa ka action kada picture page ug adunay orange arrow sa exact click target, gikan download/extract/copy/paste hangtod final output.
 3. I-side-by-side ang TEXT GUIDE ug PICTURE TUTORIAL samtang nagtrabaho sa QGIS.
 4. Ayaw sundoga ang daang folder names nga makita sa manual screenshots. Gamita ang exercise-labeled paths nga naa sa TEXT GUIDE.
 
