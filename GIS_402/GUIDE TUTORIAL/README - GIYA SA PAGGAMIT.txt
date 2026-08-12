@@ -4,7 +4,7 @@ QGIS nga ablihan: QGIS Desktop 2.14.3 (Essen)
 
 SA MATAG EXERCISE FOLDER:
 1. Ablihi una ang TEXT GUIDE. Dinhi makita ang Bisaya nga step-by-step, data paths, output names, ug download links.
-2. Ablihi sunod ang PICTURE TUTORIAL. Ang GitHub download/extract buhaton kausa lamang sa Exercise 02. Ang Exercise 03-16 continuation na: actual Windows File Explorer ug QGIS 2.14.3 screenshots, usa ka action kada picture page, ug straight orange arrow sa exact click target.
+2. Ablihi sunod ang PICTURE TUTORIAL. Ang GitHub download/extract buhaton kausa lamang sa Exercise 02. Ang Exercise 03-16 magsugod sa Windows+E ug actual folder-by-folder clicks: Desktop, GIS PRACTICE, GIS_402, DATA/OUTPUT, category, exact Exercise folder, copy/paste, dayon QGIS 2.14.3. Usa ka action kada picture page ug straight orange arrow sa exact target.
 3. I-side-by-side ang TEXT GUIDE ug PICTURE TUTORIAL samtang nagtrabaho sa QGIS.
 4. Ayaw sundoga ang daang folder names nga makita sa manual screenshots. Gamita ang exercise-labeled paths nga naa sa TEXT GUIDE.
 
@@ -41,4 +41,4 @@ IMPORTANT - DUHA KA REPOSITORY
 2. GIS-PRACTICE_EXECUTION = blank Exercise 02 workspace nga imong pun-on ug imong save-an sa Exercises 03-16.
    https://github.com/4L4CRlTY/GIS-PRACTICE_EXECUTION
 
-Sa Exercise 02 lamang i-download ug i-extract ang Main ug Execution repositories. Sa Exercise 03-16, ayaw na pag-download balik; ablihi lamang ang existing source folder ug sundon ang exact source/destination paths sa picture tutorial.
+Sa Exercise 02 lamang i-download ug i-extract ang Main ug Execution repositories. Sa Exercise 03-16, sundon ang actual File Explorer screenshots gikan Windows+E ug matag folder click; dili kinahanglan mosabot daan sa written path.
