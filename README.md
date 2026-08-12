@@ -199,6 +199,8 @@ I-check ang title bar. Para sa manual-aligned tutorials, kinahanglan makita ang 
 
 ### Happy mapping! 🌏
 
-Made for GIS 402 beginners and classmates learning QGIS together.
+Made with 🧡 for GIS 402 beginners and classmates learning QGIS together.
+
+### Made by Manny "Alacrity" Merino
 
 </div>
