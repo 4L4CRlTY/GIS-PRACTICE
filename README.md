@@ -2,6 +2,8 @@
 
 # 🗺️ GIS PRACTICE
 
+### Made by Manny "Alacrity" Merino
+
 ### GIS 402 Beginner Learning Package
 
 **Exercises 01–16 · Bisaya Guides · QGIS Projects · Practice Data · Expected Outputs**
