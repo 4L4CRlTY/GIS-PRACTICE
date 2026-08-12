@@ -20,6 +20,8 @@
 [📁 Browse Exercises](<GIS_402/GUIDE TUTORIAL>)
 ·
 [🧭 Dataset Source & Setup](<GIS_402/GUIDE TUTORIAL/DATASET SOURCE AND SETUP GUIDE - BISAYA.md>)
+·
+[🧪 Download Blank Execution Workspace](https://github.com/4L4CRlTY/GIS-PRACTICE_EXECUTION/archive/refs/heads/main.zip)
 
 </div>
 
@@ -32,6 +34,8 @@ Kini nga repository usa ka **beginner-friendly GIS 402 practice package**. Naa n
 > **Dili na kinahanglan mano-manohon og create ang folders.** I-download ug i-extract lamang ang complete package.
 
 Kini nga main repository mao ang **guide ug reference/answer copy**. Ang separate **Practice - No Output** repository mao ang gamiton sa estudyante sa paghimo sa Exercises 03–16 gikan sa sinugdanan. Pinaagi sa pag-download ug pag-extract sa practice repository, kompleto na dayon ang Exercise 02 folder structure.
+
+➡️ **Blank practice repository:** [GIS-PRACTICE_EXECUTION](https://github.com/4L4CRlTY/GIS-PRACTICE_EXECUTION)
 
 ---
 

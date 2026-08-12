@@ -33,3 +33,12 @@ IMPORTANTE:
 - Ang pipila ka old plugins ug websites sa manual posible nga dili na available. Gamita ang current official alternatives nga naa sa TEXT GUIDE.
 - Kanunay i-save ang project ug output sa folder nga adunay Exercise number aron dili malibog.
 - Ang daang manual-based picture tutorial naa sa PICTURE TUTORIAL\MANUAL REFERENCE (OLD) isip backup.
+IMPORTANT - DUHA KA REPOSITORY
+
+1. GIS-PRACTICE = guides, source/reference datasets, picture tutorials, ug expected outputs.
+   https://github.com/4L4CRlTY/GIS-PRACTICE
+
+2. GIS-PRACTICE_EXECUTION = blank Exercise 02 workspace nga imong pun-on ug imong save-an sa Exercises 03-16.
+   https://github.com/4L4CRlTY/GIS-PRACTICE_EXECUTION
+
+I-download ang Execution workspace una. Sa matag picture tutorial, sundon ang exact source ug destination paths sa pag-copy/download sa dataset.
